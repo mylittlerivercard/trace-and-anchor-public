@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Trace & Anchor Certificate (Sample)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color: #0f172a; }
+    h1 { font-size: 22px; margin-bottom: 4px; }
+    .meta { margin: 12px 0; }
+    .label { color: #475569; font-weight: 600; width: 160px; display: inline-block; }
+    code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+    .box { border: 1px solid #cbd5e1; padding: 16px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Trace & Anchor — Proof of Existence</h1>
+  <p>This sample certificate illustrates the public data attached to an anchoring event.</p>
+
+  <div class="meta">
+    <div><span class="label">Hash (SHA-256)</span><code>2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae</code></div>
+    <div><span class="label">TXID</span><code>5Cj...f9</code></div>
+    <div><span class="label">Anchored at</span>2025-12-03T22:40:00Z (UTC)</div>
+    <div><span class="label">File name</span>hello.txt</div>
+  </div>
+
+  <div class="box">
+    <strong>How to verify</strong>
+    <ol>
+      <li>Compute <code>sha256sum hello.txt</code> locally.</li>
+      <li>Open the TXID above in a Solana explorer.</li>
+      <li>Check that the memo payload equals the hash printed locally.</li>
+      <li>If they match, the file existed unchanged at the block time.</li>
+    </ol>
+  </div>
+</body>
+</html>

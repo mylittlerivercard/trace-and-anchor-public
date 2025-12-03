@@ -1,0 +1,15 @@
+{
+  "hash": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
+  "txid": "5Cj...f9",
+  "anchored_at": "2025-12-03T22:40:00Z",
+  "filename": "hello.txt",
+  "metadata": {
+    "description": "Sample certificate from public repo",
+    "issuer": "Trace & Anchor"
+  },
+  "verification_steps": [
+    "Compute sha256 locally on the original file.",
+    "Open the TXID in a Solana explorer.",
+    "Confirm memo payload equals the local hash."
+  ]
+}
